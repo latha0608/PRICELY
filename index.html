@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PRICELY | Simple & Flexible Pricing</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            PRICELY<span>.</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#" class="login-btn">Log in</a>
+            <a href="#pricing" class="nav-cta">Get Started ↗</a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                ✦ SIMPLE, TRANSPARENT PRICING
+            </div>
+
+            <h1>
+                Plans that grow<br>
+                with <span>your business.</span>
+            </h1>
+
+            <p>
+                Choose the perfect plan for your needs.
+                Powerful features, flexible pricing and
+                everything you need to move forward.
+            </p>
+
+            <a href="#pricing" class="hero-btn">
+                Explore Plans →
+            </a>
+
+            <div class="hero-note">
+                ✓ No hidden fees &nbsp;&nbsp; ✓ Cancel anytime
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRICING SECTION -->
+
+    <section class="pricing-section" id="pricing">
+
+        <div class="section-heading">
+
+            <span class="section-tag">OUR PRICING</span>
+
+            <h2>
+                Choose your perfect plan
+            </h2>
+
+            <p>
+                Flexible plans designed for every stage of your journey.
+            </p>
+
+        </div>
+
+
+        <!-- BILLING TOGGLE -->
+
+        <div class="billing-toggle">
+
+            <span class="billing-label active">Monthly</span>
+
+            <button class="toggle-switch"
+                id="billingToggle"
+                type="button"
+                aria-label="Switch billing period"
+                aria-pressed="false">
+
+                <span class="toggle-circle"></span>
+
+            </button>
+
+            <span class="billing-label">Yearly</span>
+
+            <span class="save-badge">SAVE UP TO 25%</span>
+
+        </div>
+
+
+        <!-- PRICING CARDS -->
+
+        <div class="pricing-container">
+
+
+            <!-- STARTER CARD -->
+
+            <div class="pricing-card"
+                data-monthly="299"
+                data-yearly="249">
+
+                <div class="plan-name">STARTER</div>
+
+                <h3>For individuals</h3>
+
+                <p class="plan-description">
+                    Everything you need to get started.
+                </p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount">299</span>
+                    <span class="period">/ month</span>
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="plan-btn">
+                    Get Started →
+                </button>
+
+                <div class="divider"></div>
+
+                <h4>WHAT'S INCLUDED</h4>
+
+                <ul>
+                    <li>✓ 3 Active Projects</li>
+                    <li>✓ Basic Analytics</li>
+                    <li>✓ 5 GB Storage</li>
+                    <li>✓ Email Support</li>
+                    <li>✓ Basic Integrations</li>
+                </ul>
+
+            </div>
+
+
+            <!-- PROFESSIONAL CARD -->
+
+            <div class="pricing-card popular-card"
+                data-monthly="699"
+                data-yearly="549">
+
+                <div class="popular-badge">
+                    MOST POPULAR
+                </div>
+
+                <div class="plan-name">PROFESSIONAL</div>
+
+                <h3>For growing teams</h3>
+
+                <p class="plan-description">
+                    Advanced tools to scale your workflow.
+                </p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount">699</span>
+                    <span class="period">/ month</span>
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="plan-btn">
+                    Get Started →
+                </button>
+
+                <div class="divider"></div>
+
+                <h4>WHAT'S INCLUDED</h4>
+
+                <ul>
+                    <li>✓ 15 Active Projects</li>
+                    <li>✓ Advanced Analytics</li>
+                    <li>✓ 50 GB Storage</li>
+                    <li>✓ Priority Support</li>
+                    <li>✓ All Integrations</li>
+                </ul>
+
+            </div>
+
+
+            <!-- ENTERPRISE CARD -->
+
+            <div class="pricing-card"
+                data-monthly="1299"
+                data-yearly="999">
+
+                <div class="value-badge">
+                    BEST VALUE
+                </div>
+
+                <div class="plan-name">ENTERPRISE</div>
+
+                <h3>For large teams</h3>
+
+                <p class="plan-description">
+                    Complete control for ambitious teams.
+                </p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount">1299</span>
+                    <span class="period">/ month</span>
+                </div>
+
+                <p class="billing-info">Billed monthly</p>
+
+                <button class="plan-btn">
+                    Get Started →
+                </button>
+
+                <div class="divider"></div>
+
+                <h4>WHAT'S INCLUDED</h4>
+
+                <ul>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ Custom Analytics</li>
+                    <li>✓ 200 GB Storage</li>
+                    <li>✓ 24/7 Priority Support</li>
+                    <li>✓ Custom Integrations</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+
+    <section class="features-section" id="features">
+
+        <div class="section-heading">
+
+            <span class="section-tag">WHY PRICELY</span>
+
+            <h2>More value. Less complexity.</h2>
+
+            <p>Everything you need, without unnecessary complications.</p>
+
+        </div>
+
+        <div class="features-container">
+
+            <div class="feature-box">
+                <span>✦</span>
+                <h3>Flexible Plans</h3>
+                <p>Choose a plan that fits your requirements.</p>
+            </div>
+
+            <div class="feature-box">
+                <span>↗</span>
+                <h3>Easy to Scale</h3>
+                <p>Upgrade whenever your business grows.</p>
+            </div>
+
+            <div class="feature-box">
+                <span>◈</span>
+                <h3>Reliable Support</h3>
+                <p>Get the assistance you need, when you need it.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION -->
+
+    <section class="faq-section" id="faq">
+
+        <div class="section-heading">
+
+            <span class="section-tag">FAQ</span>
+
+            <h2>Frequently asked questions</h2>
+
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <h3>Can I change my plan later?</h3>
+                <p>Yes! You can upgrade or change your plan whenever you need.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I cancel my subscription?</h3>
+                <p>Yes. You can cancel your subscription at any time.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Is yearly billing cheaper?</h3>
+                <p>Yes! Yearly plans offer lower monthly-equivalent pricing.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="logo">PRICELY<span>.</span></div>
+
+        <p>Simple pricing. Smarter decisions.</p>
+
+        <p class="copyright">
+            © 2026 PRICELY. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
