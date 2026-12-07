@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Billing & Payments | PRICELY</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">
+            <h2>PRICELY<span>.</span></h2>
+        </div>
+
+        <div class="sidebar-menu">
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <a href="dashboard.html" class="sidebar-link">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="subscription.html" class="sidebar-link">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Subscriptions</span>
+            </a>
+
+            <a href="billing.html" class="sidebar-link active">
+                <i class="fa-solid fa-wallet"></i>
+                <span>Billing & Payments</span>
+            </a>
+
+            <a href="#" class="sidebar-link">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Analytics</span>
+            </a>
+
+            <p class="menu-label">PREFERENCES</p>
+
+            <a href="profile.html" class="sidebar-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My Profile</span>
+            </a>
+
+            <a href="settings.html" class="sidebar-link">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="contact.html" class="sidebar-link">
+                <i class="fa-regular fa-circle-question"></i>
+                <span>Help Center</span>
+            </a>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <div class="upgrade-icon">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+
+                <h4>Upgrade Your Plan</h4>
+
+                <p>Unlock more powerful features.</p>
+
+                <a href="pricing.html">Explore Plans</a>
+
+            </div>
+
+            <a href="login.html" class="sidebar-link logout-link">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign Out</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div>
+                    <p class="breadcrumb">Workspace / Billing</p>
+                    <h2>Billing & Payments</h2>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="topbar-profile">
+
+                    <div class="profile-avatar">LK</div>
+
+                    <div>
+                        <h4>Latha K.</h4>
+                        <p>Free Plan</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- BILLING PAGE -->
+
+        <section class="billing-page">
+
+            <div class="billing-heading">
+
+                <div>
+                    <h1>Billing & Payments</h1>
+
+                    <p>
+                        Track your spending, manage payment methods and view transactions.
+                    </p>
+                </div>
+
+                <button class="billing-export-btn" id="billingExportBtn">
+                    <i class="fa-solid fa-download"></i>
+                    Export History
+                </button>
+
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+
+            <div class="billing-summary">
+
+                <div class="billing-stat-card">
+
+                    <div class="billing-stat-top">
+                        <span>Total Spent</span>
+
+                        <div class="billing-stat-icon blue">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                    </div>
+
+                    <h2 id="totalSpent">₹8,450</h2>
+
+                    <p>Across all transactions</p>
+
+                </div>
+
+
+                <div class="billing-stat-card">
+
+                    <div class="billing-stat-top">
+                        <span>This Month</span>
+
+                        <div class="billing-stat-icon green">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+
+                    <h2 id="thisMonthSpent">₹2,497</h2>
+
+                    <p>Current billing period</p>
+
+                </div>
+
+
+                <div class="billing-stat-card">
+
+                    <div class="billing-stat-top">
+                        <span>Successful Payments</span>
+
+                        <div class="billing-stat-icon purple">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                    </div>
+
+                    <h2 id="successfulPayments">8</h2>
+
+                    <p>Completed transactions</p>
+
+                </div>
+
+
+                <div class="billing-stat-card">
+
+                    <div class="billing-stat-top">
+                        <span>Pending Payments</span>
+
+                        <div class="billing-stat-icon orange">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                    </div>
+
+                    <h2 id="pendingPayments">1</h2>
+
+                    <p>Awaiting payment</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TWO COLUMN SECTION -->
+
+            <div class="billing-grid">
+
+
+                <!-- PAYMENT METHODS -->
+
+                <div class="billing-card payment-methods-card">
+
+                    <div class="billing-card-heading">
+
+                        <div>
+                            <h2>Payment Methods</h2>
+                            <p>Manage your saved payment options.</p>
+                        </div>
+
+                        <button class="billing-add-btn" id="addPaymentMethodBtn">
+                            <i class="fa-solid fa-plus"></i>
+                            Add New
+                        </button>
+
+                    </div>
+
+
+                    <div id="paymentMethodsList">
+
+                        <div class="payment-method-item">
+
+                            <div class="payment-method-icon">
+                                <i class="fa-brands fa-cc-visa"></i>
+                            </div>
+
+                            <div class="payment-method-details">
+                                <h4>Visa ending in 4242</h4>
+                                <p>Expires 08/28</p>
+                            </div>
+
+                            <span class="default-payment">Default</span>
+
+                            <button class="payment-more-btn">
+                                <i class="fa-solid fa-ellipsis"></i>
+                            </button>
+
+                        </div>
+
+
+                        <div class="payment-method-item">
+
+                            <div class="payment-method-icon upi-icon">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                            </div>
+
+                            <div class="payment-method-details">
+                                <h4>UPI Payment</h4>
+                                <p>latha@upi</p>
+                            </div>
+
+                            <button class="payment-more-btn">
+                                <i class="fa-solid fa-ellipsis"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- UPCOMING PAYMENT -->
+
+                <div class="billing-card upcoming-payment-card">
+
+                    <div class="billing-card-heading">
+                        <div>
+                            <h2>Upcoming Payment</h2>
+                            <p>Your next scheduled transaction.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="upcoming-payment-content">
+
+                        <div class="upcoming-payment-icon">
+                            <i class="fa-brands fa-spotify"></i>
+                        </div>
+
+                        <div>
+                            <h3>Spotify Premium</h3>
+                            <p>Monthly subscription</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="upcoming-payment-amount">
+                        <span>Expected Amount</span>
+                        <h2>₹119.00</h2>
+                    </div>
+
+
+                    <div class="upcoming-payment-date">
+                        <i class="fa-regular fa-calendar"></i>
+                        Next billing: December 10, 2026
+                    </div>
+
+                    <a href="subscription.html" class="view-subscription-link">
+                        View Subscription
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- TRANSACTION HISTORY -->
+
+            <div class="billing-card transaction-section">
+
+                <div class="billing-card-heading">
+
+                    <div>
+                        <h2>Transaction History</h2>
+                        <p>Review your recent payments and invoices.</p>
+                    </div>
+
+                    <div class="transaction-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="text"
+                            id="transactionSearch"
+                            placeholder="Search transactions..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="transaction-filters">
+
+                    <button class="transaction-filter active" data-status="all">
+                        All Transactions
+                    </button>
+
+                    <button class="transaction-filter" data-status="successful">
+                        Successful
+                    </button>
+
+                    <button class="transaction-filter" data-status="pending">
+                        Pending
+                    </button>
+
+                    <button class="transaction-filter" data-status="failed">
+                        Failed
+                    </button>
+
+                </div>
+
+
+                <div class="transaction-table-wrapper">
+
+                    <table class="transaction-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>TRANSACTION</th>
+                                <th>DATE</th>
+                                <th>PAYMENT METHOD</th>
+                                <th>AMOUNT</th>
+                                <th>STATUS</th>
+                                <th>INVOICE</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="transactionList">
+
+                            <tr>
+                                <td colspan="6">
+                                    Loading transactions...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+
+                    <div id="emptyTransactions" hidden>
+
+                        <i class="fa-solid fa-receipt"></i>
+
+                        <h3>No transactions found</h3>
+
+                        <p>Try another search or filter.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BILLING INFORMATION -->
+
+            <div class="billing-card billing-information">
+
+                <div class="billing-card-heading">
+
+                    <div>
+                        <h2>Billing Information</h2>
+                        <p>Details associated with your billing profile.</p>
+                    </div>
+
+                    <button class="billing-edit-btn" id="editBillingInfoBtn">
+                        <i class="fa-solid fa-pen"></i>
+                        Edit Details
+                    </button>
+
+                </div>
+
+
+                <div class="billing-info-grid">
+
+                    <div>
+                        <span>Full Name</span>
+                        <h4 id="billingName">Latha K.</h4>
+                    </div>
+
+                    <div>
+                        <span>Email Address</span>
+                        <h4 id="billingEmail">latha@example.com</h4>
+                    </div>
+
+                    <div>
+                        <span>Billing Country</span>
+                        <h4 id="billingCountry">India</h4>
+                    </div>
+
+                    <div>
+                        <span>Currency</span>
+                        <h4>Indian Rupee (INR)</h4>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <p>© 2026 PRICELY. All rights reserved.</p>
+
+            <div>
+                <a href="about.html">About</a>
+                <a href="contact.html">Support</a>
+                <a href="faq.html">Help</a>
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- ADD PAYMENT METHOD MODAL -->
+
+<div class="billing-modal" id="paymentModal">
+
+    <div class="billing-modal-content">
+
+        <div class="billing-modal-header">
+
+            <div>
+                <h2>Add Payment Method</h2>
+                <p>Add a display-only payment method to your demo account.</p>
+            </div>
+
+            <button class="billing-modal-close" id="closePaymentModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <form id="paymentMethodForm">
+
+            <div class="billing-form-group">
+
+                <label for="paymentType">Payment Type</label>
+
+                <select id="paymentType" required>
+                    <option value="">Select payment type</option>
+                    <option value="Visa">Visa</option>
+                    <option value="Mastercard">Mastercard</option>
+                    <option value="UPI">UPI</option>
+                </select>
+
+            </div>
+
+
+            <div class="billing-form-group">
+
+                <label for="paymentLabel">Display Name</label>
+
+                <input
+                    type="text"
+                    id="paymentLabel"
+                    placeholder="Example: My Visa Card"
+                    required
+                >
+
+            </div>
+
+
+            <div class="billing-form-group">
+
+                <label for="paymentReference">Masked Reference</label>
+
+                <input
+                    type="text"
+                    id="paymentReference"
+                    placeholder="Example: ending in 4242"
+                    maxlength="30"
+                    required
+                >
+
+            </div>
+
+
+            <p class="billing-demo-note">
+                Demo only. Do not enter real card numbers, CVVs, PINs or banking credentials.
+            </p>
+
+
+            <div class="billing-modal-actions">
+
+                <button type="button" id="cancelPaymentModal">
+                    Cancel
+                </button>
+
+                <button type="submit" class="billing-save-btn">
+                    Save Method
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- EDIT BILLING INFORMATION MODAL -->
+
+<div class="billing-modal" id="billingInfoModal">
+
+    <div class="billing-modal-content">
+
+        <div class="billing-modal-header">
+
+            <div>
+                <h2>Edit Billing Information</h2>
+                <p>Update your profile display details.</p>
+            </div>
+
+            <button class="billing-modal-close" id="closeBillingInfoModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <form id="billingInfoForm">
+
+            <div class="billing-form-group">
+                <label for="billingNameInput">Full Name</label>
+
+                <input type="text" id="billingNameInput" required>
+            </div>
+
+
+            <div class="billing-form-group">
+                <label for="billingEmailInput">Email Address</label>
+
+                <input type="email" id="billingEmailInput" required>
+            </div>
+
+
+            <div class="billing-form-group">
+                <label for="billingCountryInput">Country</label>
+
+                <input type="text" id="billingCountryInput" required>
+            </div>
+
+
+            <div class="billing-modal-actions">
+
+                <button type="button" id="cancelBillingInfo">
+                    Cancel
+                </button>
+
+                <button type="submit" class="billing-save-btn">
+                    Save Changes
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="js/billing.js"></script>
+
+</body>
+</html>

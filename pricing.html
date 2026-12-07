@@ -1,0 +1,307 @@
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | PRICELY</title>
+
+    <link rel="stylesheet" href="css/pricing.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="index.html" class="logo">PRICELY<span>.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pricing.html" class="active">Pricing</a>
+        <a href="features.html">Features</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Log in</a>
+        <a href="register.html" class="signup-btn">Get Started</a>
+    </div>
+</header>
+
+
+<!-- PRICING HERO -->
+<section class="pricing-hero">
+    <span class="eyebrow">SIMPLE & TRANSPARENT PRICING</span>
+
+    <h1>Choose a plan that<br>works for <span>you.</span></h1>
+
+    <p>
+        Flexible plans designed to help you manage subscriptions,
+        track expenses and grow your business.
+    </p>
+
+    <!-- BILLING TOGGLE -->
+    <div class="billing-switch">
+        <span id="monthlyLabel" class="selected">Monthly</span>
+
+        <label class="switch">
+            <input type="checkbox" id="billingToggle">
+            <span class="slider"></span>
+        </label>
+
+        <span id="yearlyLabel">Yearly</span>
+        <span class="save-badge">Save up to 25%</span>
+    </div>
+</section>
+
+
+<!-- PRICING CARDS -->
+<section class="pricing-section">
+
+    <div class="pricing-grid">
+
+        <!-- STARTER -->
+        <div class="pricing-card">
+
+            <div class="plan-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <h3>Starter</h3>
+
+            <p class="plan-description">
+                Everything you need to get started.
+            </p>
+
+            <div class="price-area">
+                <span class="currency">₹</span>
+                <span class="price"
+                    data-monthly="299"
+                    data-yearly="269">299</span>
+                <span class="period">/ month</span>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <a href="register.html?plan=starter" class="plan-btn">
+                Get Started
+            </a>
+
+            <div class="divider"></div>
+
+            <h4>What's included</h4>
+
+            <ul class="feature-list">
+                <li><i class="fa-solid fa-check"></i> 3 active projects</li>
+                <li><i class="fa-solid fa-check"></i> Basic dashboard</li>
+                <li><i class="fa-solid fa-check"></i> Subscription tracking</li>
+                <li><i class="fa-solid fa-check"></i> Email notifications</li>
+                <li class="disabled"><i class="fa-solid fa-xmark"></i> Advanced analytics</li>
+                <li class="disabled"><i class="fa-solid fa-xmark"></i> Priority support</li>
+            </ul>
+
+        </div>
+
+
+        <!-- PROFESSIONAL -->
+        <div class="pricing-card popular">
+
+            <div class="popular-badge">MOST POPULAR</div>
+
+            <div class="plan-icon">
+                <i class="fa-solid fa-rocket"></i>
+            </div>
+
+            <h3>Professional</h3>
+
+            <p class="plan-description">
+                More control for growing teams.
+            </p>
+
+            <div class="price-area">
+                <span class="currency">₹</span>
+                <span class="price"
+                    data-monthly="699"
+                    data-yearly="549">699</span>
+                <span class="period">/ month</span>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <a href="register.html?plan=professional" class="plan-btn">
+                Choose Professional
+            </a>
+
+            <div class="divider"></div>
+
+            <h4>Everything in Starter, plus</h4>
+
+            <ul class="feature-list">
+                <li><i class="fa-solid fa-check"></i> 15 active projects</li>
+                <li><i class="fa-solid fa-check"></i> Advanced dashboard</li>
+                <li><i class="fa-solid fa-check"></i> Advanced analytics</li>
+                <li><i class="fa-solid fa-check"></i> Automated reminders</li>
+                <li><i class="fa-solid fa-check"></i> Priority support</li>
+                <li><i class="fa-solid fa-check"></i> Export reports</li>
+            </ul>
+
+        </div>
+
+
+        <!-- BUSINESS -->
+        <div class="pricing-card">
+
+            <div class="plan-icon">
+                <i class="fa-solid fa-building"></i>
+            </div>
+
+            <h3>Business</h3>
+
+            <p class="plan-description">
+                Powerful tools for larger operations.
+            </p>
+
+            <div class="price-area">
+                <span class="currency">₹</span>
+                <span class="price"
+                    data-monthly="1299"
+                    data-yearly="999">1299</span>
+                <span class="period">/ month</span>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <a href="register.html?plan=business" class="plan-btn">
+                Choose Business
+            </a>
+
+            <div class="divider"></div>
+
+            <h4>Everything in Professional, plus</h4>
+
+            <ul class="feature-list">
+                <li><i class="fa-solid fa-check"></i> Unlimited projects</li>
+                <li><i class="fa-solid fa-check"></i> Team collaboration</li>
+                <li><i class="fa-solid fa-check"></i> Custom reports</li>
+                <li><i class="fa-solid fa-check"></i> Advanced integrations</li>
+                <li><i class="fa-solid fa-check"></i> Dedicated support</li>
+                <li><i class="fa-solid fa-check"></i> Custom permissions</li>
+            </ul>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- COMPARISON SECTION -->
+<section class="comparison-section">
+
+    <div class="section-heading">
+        <span class="eyebrow">COMPARE PLANS</span>
+        <h2>Find the right fit for your needs.</h2>
+        <p>Explore what each plan offers before making your decision.</p>
+    </div>
+
+    <div class="comparison-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Features</th>
+                    <th>Starter</th>
+                    <th>Professional</th>
+                    <th>Business</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Active Projects</td>
+                    <td>3</td>
+                    <td>15</td>
+                    <td>Unlimited</td>
+                </tr>
+
+                <tr>
+                    <td>Analytics</td>
+                    <td>Basic</td>
+                    <td>Advanced</td>
+                    <td>Advanced</td>
+                </tr>
+
+                <tr>
+                    <td>Reports Export</td>
+                    <td>—</td>
+                    <td><i class="fa-solid fa-check"></i></td>
+                    <td><i class="fa-solid fa-check"></i></td>
+                </tr>
+
+                <tr>
+                    <td>Team Collaboration</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td><i class="fa-solid fa-check"></i></td>
+                </tr>
+
+                <tr>
+                    <td>Priority Support</td>
+                    <td>—</td>
+                    <td><i class="fa-solid fa-check"></i></td>
+                    <td><i class="fa-solid fa-check"></i></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="pricing-cta">
+    <h2>Still deciding?</h2>
+    <p>Explore PRICELY and find a plan that fits your workflow.</p>
+    <a href="contact.html">Talk to our team <i class="fa-solid fa-arrow-right"></i></a>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <a href="index.html" class="logo">PRICELY<span>.</span></a>
+            <p>Smarter subscription management starts here.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="about.html">About</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 PRICELY. Demo project. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+<script src="js/pricing.js"></script>
+
+</body>
+</html>

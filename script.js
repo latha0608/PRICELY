@@ -1,69 +1,39 @@
-// SELECT ELEMENTS
-
+// PRICING TOGGLE — for the future Pricing page
 const billingToggle = document.getElementById("billingToggle");
 
-const pricingCards = document.querySelectorAll(".pricing-card");
+if (billingToggle) {
+    billingToggle.addEventListener("change", () => {
+        const isYearly = billingToggle.checked;
 
-const billingLabels = document.querySelectorAll(".billing-label");
+        document.querySelectorAll(".price").forEach((price) => {
+            price.textContent = isYearly
+                ? price.dataset.yearly
+                : price.dataset.monthly;
+        });
 
-
-// BILLING TOGGLE
-
-billingToggle.addEventListener("click", function () {
-
-    // Check current billing mode
-
-    const isYearly = billingToggle.getAttribute("aria-pressed") === "true";
-
-    // Switch billing mode
-
-    const newYearly = !isYearly;
-
-    billingToggle.setAttribute("aria-pressed", newYearly);
-
-
-    // Update active labels
-
-    billingLabels[0].classList.toggle("active", !newYearly);
-
-    billingLabels[1].classList.toggle("active", newYearly);
-
-
-    // Update pricing cards
-
-    pricingCards.forEach(function (card) {
-
-        const monthlyPrice = card.dataset.monthly;
-
-        const yearlyPrice = card.dataset.yearly;
-
-        const amount = card.querySelector(".amount");
-
-        const period = card.querySelector(".period");
-
-        const billingInfo = card.querySelector(".billing-info");
-
-
-        // Change price
-
-        if (newYearly) {
-
-            amount.textContent = yearlyPrice;
-
-            period.textContent = "/ month";
-
-            billingInfo.textContent = "Billed annually";
-
-        } else {
-
-            amount.textContent = monthlyPrice;
-
-            period.textContent = "/ month";
-
-            billingInfo.textContent = "Billed monthly";
-
-        }
-
+        document.querySelectorAll(".billing-label").forEach((label) => {
+            label.textContent = isYearly ? "/ year" : "/ month";
+        });
     });
+}
 
+// SCROLL REVEAL ANIMATION
+const revealElements = document.querySelectorAll(
+    ".feature-card, .step-card, .stat-card, .section-heading, .cta-section"
+);
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+revealElements.forEach((element) => {
+    element.classList.add("reveal");
+    observer.observe(element);
 });

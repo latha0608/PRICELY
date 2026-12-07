@@ -1,0 +1,700 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #F7F9FC;
+    color: #172B4D;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+:root {
+    --navy: #142D4E;
+    --blue: #2878FF;
+    --light-blue: #EAF2FF;
+    --muted: #718096;
+    --border: #E5EAF1;
+    --white: #FFFFFF;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748B;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--blue);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.login-btn {
+    color: var(--navy);
+}
+
+.signup-btn {
+    background: var(--navy);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background: var(--blue);
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   PRICING HERO
+========================= */
+
+.pricing-hero {
+    text-align: center;
+    padding: 90px 20px 55px;
+    background: linear-gradient(180deg, #EDF4FF, #F7F9FC);
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 20px;
+}
+
+.pricing-hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.13;
+    letter-spacing: -2px;
+    color: var(--navy);
+}
+
+.pricing-hero h1 span {
+    color: var(--blue);
+}
+
+.pricing-hero > p {
+    max-width: 580px;
+    margin: 20px auto 30px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   BILLING SWITCH
+========================= */
+
+.billing-switch {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.billing-switch .selected {
+    color: var(--navy);
+}
+
+.switch {
+    position: relative;
+    width: 52px;
+    height: 28px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+    background: #CBD5E1;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 4px;
+    bottom: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: var(--blue);
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(24px);
+}
+
+.save-badge {
+    background: #DDF8EA;
+    color: #16834A;
+    padding: 7px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+}
+
+
+/* =========================
+   PRICING CARDS
+========================= */
+
+.pricing-section {
+    padding: 35px 8% 100px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1180px;
+    margin: auto;
+    align-items: stretch;
+}
+
+.pricing-card {
+    position: relative;
+    background: white;
+    padding: 35px 30px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pricing-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 20px 45px rgba(20, 45, 78, 0.10);
+}
+
+.plan-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: var(--light-blue);
+    color: var(--blue);
+    border-radius: 12px;
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+.pricing-card h3 {
+    font-size: 22px;
+    color: var(--navy);
+}
+
+.plan-description {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 9px;
+    line-height: 1.6;
+}
+
+.price-area {
+    display: flex;
+    align-items: baseline;
+    margin-top: 28px;
+    color: var(--navy);
+}
+
+.currency {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.price {
+    font-size: 43px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.period {
+    font-size: 13px;
+    color: var(--muted);
+    margin-left: 5px;
+}
+
+.billing-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.plan-btn {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    padding: 14px;
+    border: 1px solid var(--navy);
+    color: var(--navy);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: var(--navy);
+    color: white;
+}
+
+.divider {
+    height: 1px;
+    background: var(--border);
+    margin: 30px 0;
+}
+
+.pricing-card h4 {
+    font-size: 13px;
+    margin-bottom: 20px;
+    color: var(--navy);
+}
+
+.feature-list {
+    list-style: none;
+}
+
+.feature-list li {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 13px;
+    color: #52647C;
+    margin-bottom: 17px;
+}
+
+.feature-list i {
+    color: #1EAA68;
+    font-size: 12px;
+}
+
+.feature-list li.disabled {
+    color: #A0AAB8;
+}
+
+.feature-list li.disabled i {
+    color: #B7C0CC;
+}
+
+
+/* =========================
+   POPULAR CARD
+========================= */
+
+.pricing-card.popular {
+    border: 2px solid var(--blue);
+    box-shadow: 0 15px 40px rgba(40, 120, 255, 0.10);
+    transform: translateY(-12px);
+}
+
+.pricing-card.popular:hover {
+    transform: translateY(-20px);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--blue);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.pricing-card.popular .plan-icon {
+    background: var(--navy);
+    color: white;
+}
+
+.pricing-card.popular .plan-btn {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue);
+}
+
+.pricing-card.popular .plan-btn:hover {
+    background: var(--navy);
+    border-color: var(--navy);
+}
+
+
+/* =========================
+   COMPARISON TABLE
+========================= */
+
+.comparison-section {
+    padding: 90px 8%;
+    background: white;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: var(--navy);
+    letter-spacing: -1px;
+}
+
+.section-heading p {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.comparison-wrapper {
+    max-width: 1050px;
+    margin: auto;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th,
+td {
+    padding: 20px 24px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+th {
+    background: #F3F7FD;
+    color: var(--navy);
+    font-weight: 800;
+}
+
+td:first-child,
+th:first-child {
+    text-align: left;
+}
+
+td {
+    color: #64748B;
+}
+
+td .fa-check {
+    color: #1EAA68;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.pricing-cta {
+    margin: 90px 8%;
+    padding: 65px 25px;
+    text-align: center;
+    background: var(--navy);
+    border-radius: 18px;
+    color: white;
+}
+
+.pricing-cta h2 {
+    font-size: 34px;
+    margin-bottom: 14px;
+}
+
+.pricing-cta p {
+    color: #C4D2E4;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.pricing-cta a {
+    display: inline-block;
+    background: white;
+    color: var(--navy);
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.pricing-cta a:hover {
+    background: var(--blue);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #FFFFFF;
+    padding: 65px 8% 25px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.footer-brand p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links h4 {
+    color: var(--navy);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--blue);
+}
+
+.footer-bottom {
+    max-width: 1150px;
+    margin: 50px auto 0;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar nav {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .pricing-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing-card.popular {
+        transform: none;
+    }
+
+    .pricing-card.popular:hover {
+        transform: translateY(-9px);
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-actions {
+        justify-content: center;
+    }
+
+    .pricing-hero {
+        padding-top: 65px;
+    }
+
+    .pricing-hero h1 {
+        font-size: 39px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .pricing-card {
+        padding: 30px 25px;
+    }
+
+    .comparison-section {
+        padding: 65px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .pricing-cta {
+        margin: 60px 5%;
+        padding: 50px 20px;
+    }
+
+    .pricing-cta h2 {
+        font-size: 28px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .navbar nav {
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .billing-switch {
+        gap: 9px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}
+/* Comparison Table Interaction */
+
+tbody tr {
+    transition: background 0.25s ease;
+}
+
+tbody tr:hover {
+    background: #F0F6FF;
+}
+
+tbody tr:hover td:first-child {
+    color: #2878FF;
+    font-weight: 700;
+}
+
+.comparison-wrapper {
+    box-shadow: 0 8px 30px rgba(20, 45, 78, 0.04);
+}

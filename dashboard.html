@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | PRICELY</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="dashboard-logo">
+            PRICELY<span>.</span>
+        </a>
+
+        <div class="sidebar-section">
+            <p class="sidebar-label">WORKSPACE</p>
+
+            <a href="dashboard.html" class="sidebar-link active">
+                <i class="fa-solid fa-house"></i>
+                Overview
+            </a>
+
+            <a href="subscription.html" class="sidebar-link">
+                <i class="fa-solid fa-layer-group"></i>
+                Subscriptions
+                <span class="sidebar-count">08</span>
+            </a>
+
+            <a href="billing.html" class="sidebar-link">
+                <i class="fa-solid fa-receipt"></i>
+                Billing & Payments
+            </a>
+
+            <a href="#" class="sidebar-link">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </a>
+        </div>
+
+
+        <div class="sidebar-section">
+
+            <p class="sidebar-label">PREFERENCES</p>
+
+            <a href="profile.html" class="sidebar-link">
+                <i class="fa-regular fa-user"></i>
+                My Profile
+            </a>
+
+            <a href="settings.html" class="sidebar-link">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+
+            <a href="faq.html" class="sidebar-link">
+                <i class="fa-regular fa-circle-question"></i>
+                Help Center
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <div class="upgrade-icon">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+
+                <h4>Upgrade your plan</h4>
+
+                <p>Unlock more powerful subscription management features.</p>
+
+                <a href="pricing.html">Explore Plans <i class="fa-solid fa-arrow-right"></i></a>
+
+            </div>
+
+
+            <a href="login.html" class="sidebar-link logout-link">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Sign Out
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div>
+                    <p class="breadcrumb">Workspace / Overview</p>
+                    <h2>Dashboard</h2>
+                </div>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="topbar-icon" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-profile">
+
+                    <div class="profile-avatar">LK</div>
+
+                    <div class="profile-info">
+                        <strong>Latha K.</strong>
+                        <span>Free Plan</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+
+        <section class="dashboard-content">
+
+
+            <!-- WELCOME -->
+
+            <div class="welcome-section">
+
+                <div>
+                    <span class="welcome-tag">MONDAY, DECEMBER 07, 2026</span>
+
+                    <h1>Welcome back, Latha! 👋</h1>
+
+                    <p>Here's what's happening with your subscriptions today.</p>
+                </div>
+
+                <a href="subscription.html" class="add-subscription-btn">
+                    <i class="fa-solid fa-plus"></i>
+                    Add Subscription
+                </a>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Total Subscriptions</span>
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                    </div>
+
+                    <h2>08</h2>
+
+                    <p class="stat-caption">Across all services</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Monthly Spending</span>
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                    </div>
+
+                    <h2>₹2,450</h2>
+
+                    <p class="stat-caption">Estimated monthly total</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Active Plans</span>
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                    </div>
+
+                    <h2>06</h2>
+
+                    <p class="stat-caption">Currently active</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <span>Upcoming Payments</span>
+                        <div class="stat-icon orange">
+                            <i class="fa-regular fa-calendar"></i>
+                        </div>
+                    </div>
+
+                    <h2>03</h2>
+
+                    <p class="stat-caption">Within the next 7 days</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ANALYTICS -->
+
+            <div class="analytics-grid">
+
+
+                <div class="dashboard-card spending-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Spending Overview</h3>
+                            <p>Track your subscription expenses.</p>
+                        </div>
+
+                        <select id="spendingFilter">
+                            <option value="monthly">Last 6 Months</option>
+                            <option value="weekly">Weekly</option>
+                        </select>
+
+                    </div>
+
+                    <div class="chart-summary">
+                        <h2>₹2,450</h2>
+                        <span>Monthly spending</span>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="spendingChart"></canvas>
+                    </div>
+
+                </div>
+
+
+                <!-- CATEGORY BREAKDOWN -->
+
+                <div class="dashboard-card category-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Subscription Categories</h3>
+                            <p>Your spending distribution.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="category-chart-container">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+
+
+                    <div class="category-list">
+
+                        <div>
+                            <span><i class="category-dot entertainment"></i> Entertainment</span>
+                            <strong>40%</strong>
+                        </div>
+
+                        <div>
+                            <span><i class="category-dot productivity"></i> Productivity</span>
+                            <strong>30%</strong>
+                        </div>
+
+                        <div>
+                            <span><i class="category-dot education"></i> Education</span>
+                            <strong>20%</strong>
+                        </div>
+
+                        <div>
+                            <span><i class="category-dot others"></i> Others</span>
+                            <strong>10%</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTTOM SECTION -->
+
+            <div class="bottom-grid">
+
+
+                <!-- UPCOMING PAYMENTS -->
+
+                <div class="dashboard-card payments-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Upcoming Payments</h3>
+                            <p>Keep track of your next renewals.</p>
+                        </div>
+
+                        <a href="billing.html">View All</a>
+
+                    </div>
+
+
+                    <div class="payment-item">
+
+                        <div class="service-icon netflix">N</div>
+
+                        <div class="payment-info">
+                            <strong>Netflix</strong>
+                            <span>December 10, 2026</span>
+                        </div>
+
+                        <strong class="payment-price">₹199</strong>
+
+                    </div>
+
+
+                    <div class="payment-item">
+
+                        <div class="service-icon spotify">
+                            <i class="fa-brands fa-spotify"></i>
+                        </div>
+
+                        <div class="payment-info">
+                            <strong>Spotify</strong>
+                            <span>December 12, 2026</span>
+                        </div>
+
+                        <strong class="payment-price">₹119</strong>
+
+                    </div>
+
+
+                    <div class="payment-item">
+
+                        <div class="service-icon youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+
+                        <div class="payment-info">
+                            <strong>YouTube Premium</strong>
+                            <span>December 14, 2026</span>
+                        </div>
+
+                        <strong class="payment-price">₹149</strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RECENT ACTIVITY -->
+
+                <div class="dashboard-card activity-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Recent Transactions</h3>
+                            <p>Your latest subscription activity.</p>
+                        </div>
+
+                        <a href="billing.html">View All</a>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="activity-info">
+                            <strong>Netflix Subscription</strong>
+                            <span>December 02, 2026</span>
+                        </div>
+
+                        <strong>₹199</strong>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="activity-info">
+                            <strong>Spotify Premium</strong>
+                            <span>November 28, 2026</span>
+                        </div>
+
+                        <strong>₹119</strong>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="activity-info">
+                            <strong>Canva Pro</strong>
+                            <span>November 25, 2026</span>
+                        </div>
+
+                        <strong>₹499</strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <footer class="dashboard-footer">
+
+                <p>© 2026 PRICELY. All rights reserved.</p>
+
+                <div>
+                    <a href="faq.html">Help</a>
+                    <a href="contact.html">Support</a>
+                    <a href="about.html">About</a>
+                </div>
+
+            </footer>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

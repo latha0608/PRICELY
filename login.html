@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | PRICELY</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <!-- LEFT PANEL -->
+
+    <div class="auth-visual">
+
+        <a href="index.html" class="auth-logo">
+            PRICELY<span>.</span>
+        </a>
+
+        <div class="visual-content">
+            <span class="visual-label">WELCOME BACK</span>
+
+            <h1>Manage your subscriptions.<br>
+                <span>Stay in control.</span>
+            </h1>
+
+            <p>
+                Everything you need to track, manage and understand
+                your subscriptions in one simple place.
+            </p>
+
+            <div class="visual-dashboard">
+
+                <div class="visual-dashboard-top">
+                    <span>Monthly Overview</span>
+                    <i class="fa-solid fa-ellipsis"></i>
+                </div>
+
+                <div class="visual-amount">
+                    ₹2,450
+                    <span> / month</span>
+                </div>
+
+                <div class="visual-progress">
+                    <div></div>
+                </div>
+
+                <div class="visual-dashboard-bottom">
+                    <span><i class="fa-solid fa-circle"></i> Active subscriptions</span>
+                    <strong>08</strong>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="visual-footer">
+            © 2026 PRICELY. All rights reserved.
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT PANEL -->
+
+    <div class="auth-form-section">
+
+        <div class="auth-mobile-logo">
+            <a href="index.html" class="auth-logo">
+                PRICELY<span>.</span>
+            </a>
+        </div>
+
+        <div class="auth-form-wrapper">
+
+            <div class="auth-heading">
+                <span class="auth-tag">YOUR ACCOUNT</span>
+
+                <h2>Welcome back!</h2>
+
+                <p>Enter your details to access your account.</p>
+            </div>
+
+
+            <form id="loginForm">
+
+                <div class="auth-input-group">
+
+                    <label for="loginEmail">Email Address</label>
+
+                    <div class="input-box">
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="auth-input-group">
+
+                    <label for="loginPassword">Password</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <button type="button" class="password-toggle" id="toggleLoginPassword" aria-label="Show password">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="auth-options">
+
+                    <label class="remember-option">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Remember me</span>
+                    </label>
+
+                    <a href="forgot-password.html">Forgot password?</a>
+
+                </div>
+
+
+                <button type="submit" class="auth-submit-btn">
+                    Sign In
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p id="loginStatus" class="auth-status"></p>
+
+            </form>
+
+
+            <div class="auth-divider">
+                <span>OR CONTINUE WITH</span>
+            </div>
+
+
+            <button type="button" class="google-login-btn" id="googleLogin">
+                <i class="fa-brands fa-google"></i>
+                Continue with Google
+            </button>
+
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Create account</a>
+            </p>
+
+
+            <a href="index.html" class="back-home">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to homepage
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>

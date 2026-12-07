@@ -5,346 +5,533 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>PRICELY | Simple & Flexible Pricing</title>
+    <title>PRICELY | Smarter Subscription Management</title>
 
-    <link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
+<!-- NAVBAR -->
 
-    <header class="navbar">
+<header class="navbar">
 
-        <div class="logo">
-            PRICELY<span>.</span>
+    <a href="index.html" class="logo">
+        PRICELY<span>.</span>
+    </a>
+
+    <nav class="nav-links">
+
+        <a href="index.html" class="nav-active">Home</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="features.html">Features</a>
+        <a href="about.html">About</a>
+
+    </nav>
+
+    <div class="nav-actions">
+
+        <a href="login.html" class="login-btn">Log in</a>
+
+        <a href="register.html" class="nav-cta">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            <span class="status-dot"></span>
+            SMARTER WAY TO MANAGE SUBSCRIPTIONS
         </div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#features">Features</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#faq">FAQ</a>
-        </nav>
-
-        <div class="nav-actions">
-            <a href="#" class="login-btn">Log in</a>
-            <a href="#pricing" class="nav-cta">Get Started ↗</a>
-        </div>
-
-    </header>
-
-
-    <!-- HERO SECTION -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <div class="hero-label">
-                ✦ SIMPLE, TRANSPARENT PRICING
-            </div>
-
-            <h1>
-                Plans that grow<br>
-                with <span>your business.</span>
-            </h1>
-
-            <p>
-                Choose the perfect plan for your needs.
-                Powerful features, flexible pricing and
-                everything you need to move forward.
-            </p>
-
-            <a href="#pricing" class="hero-btn">
-                Explore Plans →
-            </a>
-
-            <div class="hero-note">
-                ✓ No hidden fees &nbsp;&nbsp; ✓ Cancel anytime
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PRICING SECTION -->
-
-    <section class="pricing-section" id="pricing">
-
-        <div class="section-heading">
-
-            <span class="section-tag">OUR PRICING</span>
-
-            <h2>
-                Choose your perfect plan
-            </h2>
-
-            <p>
-                Flexible plans designed for every stage of your journey.
-            </p>
-
-        </div>
-
-
-        <!-- BILLING TOGGLE -->
-
-        <div class="billing-toggle">
-
-            <span class="billing-label active">Monthly</span>
-
-            <button class="toggle-switch"
-                id="billingToggle"
-                type="button"
-                aria-label="Switch billing period"
-                aria-pressed="false">
-
-                <span class="toggle-circle"></span>
-
-            </button>
-
-            <span class="billing-label">Yearly</span>
-
-            <span class="save-badge">SAVE UP TO 25%</span>
-
-        </div>
-
-
-        <!-- PRICING CARDS -->
-
-        <div class="pricing-container">
-
-
-            <!-- STARTER CARD -->
-
-            <div class="pricing-card"
-                data-monthly="299"
-                data-yearly="249">
-
-                <div class="plan-name">STARTER</div>
-
-                <h3>For individuals</h3>
-
-                <p class="plan-description">
-                    Everything you need to get started.
-                </p>
-
-                <div class="price">
-                    <span class="currency">₹</span>
-                    <span class="amount">299</span>
-                    <span class="period">/ month</span>
-                </div>
-
-                <p class="billing-info">Billed monthly</p>
-
-                <button class="plan-btn">
-                    Get Started →
-                </button>
-
-                <div class="divider"></div>
-
-                <h4>WHAT'S INCLUDED</h4>
-
-                <ul>
-                    <li>✓ 3 Active Projects</li>
-                    <li>✓ Basic Analytics</li>
-                    <li>✓ 5 GB Storage</li>
-                    <li>✓ Email Support</li>
-                    <li>✓ Basic Integrations</li>
-                </ul>
-
-            </div>
-
-
-            <!-- PROFESSIONAL CARD -->
-
-            <div class="pricing-card popular-card"
-                data-monthly="699"
-                data-yearly="549">
-
-                <div class="popular-badge">
-                    MOST POPULAR
-                </div>
-
-                <div class="plan-name">PROFESSIONAL</div>
-
-                <h3>For growing teams</h3>
-
-                <p class="plan-description">
-                    Advanced tools to scale your workflow.
-                </p>
-
-                <div class="price">
-                    <span class="currency">₹</span>
-                    <span class="amount">699</span>
-                    <span class="period">/ month</span>
-                </div>
-
-                <p class="billing-info">Billed monthly</p>
-
-                <button class="plan-btn">
-                    Get Started →
-                </button>
-
-                <div class="divider"></div>
-
-                <h4>WHAT'S INCLUDED</h4>
-
-                <ul>
-                    <li>✓ 15 Active Projects</li>
-                    <li>✓ Advanced Analytics</li>
-                    <li>✓ 50 GB Storage</li>
-                    <li>✓ Priority Support</li>
-                    <li>✓ All Integrations</li>
-                </ul>
-
-            </div>
-
-
-            <!-- ENTERPRISE CARD -->
-
-            <div class="pricing-card"
-                data-monthly="1299"
-                data-yearly="999">
-
-                <div class="value-badge">
-                    BEST VALUE
-                </div>
-
-                <div class="plan-name">ENTERPRISE</div>
-
-                <h3>For large teams</h3>
-
-                <p class="plan-description">
-                    Complete control for ambitious teams.
-                </p>
-
-                <div class="price">
-                    <span class="currency">₹</span>
-                    <span class="amount">1299</span>
-                    <span class="period">/ month</span>
-                </div>
-
-                <p class="billing-info">Billed monthly</p>
-
-                <button class="plan-btn">
-                    Get Started →
-                </button>
-
-                <div class="divider"></div>
-
-                <h4>WHAT'S INCLUDED</h4>
-
-                <ul>
-                    <li>✓ Unlimited Projects</li>
-                    <li>✓ Custom Analytics</li>
-                    <li>✓ 200 GB Storage</li>
-                    <li>✓ 24/7 Priority Support</li>
-                    <li>✓ Custom Integrations</li>
-                </ul>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FEATURES SECTION -->
-
-    <section class="features-section" id="features">
-
-        <div class="section-heading">
-
-            <span class="section-tag">WHY PRICELY</span>
-
-            <h2>More value. Less complexity.</h2>
-
-            <p>Everything you need, without unnecessary complications.</p>
-
-        </div>
-
-        <div class="features-container">
-
-            <div class="feature-box">
-                <span>✦</span>
-                <h3>Flexible Plans</h3>
-                <p>Choose a plan that fits your requirements.</p>
-            </div>
-
-            <div class="feature-box">
-                <span>↗</span>
-                <h3>Easy to Scale</h3>
-                <p>Upgrade whenever your business grows.</p>
-            </div>
-
-            <div class="feature-box">
-                <span>◈</span>
-                <h3>Reliable Support</h3>
-                <p>Get the assistance you need, when you need it.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FAQ SECTION -->
-
-    <section class="faq-section" id="faq">
-
-        <div class="section-heading">
-
-            <span class="section-tag">FAQ</span>
-
-            <h2>Frequently asked questions</h2>
-
-        </div>
-
-        <div class="faq-container">
-
-            <div class="faq-item">
-                <h3>Can I change my plan later?</h3>
-                <p>Yes! You can upgrade or change your plan whenever you need.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3>Can I cancel my subscription?</h3>
-                <p>Yes. You can cancel your subscription at any time.</p>
-            </div>
-
-            <div class="faq-item">
-                <h3>Is yearly billing cheaper?</h3>
-                <p>Yes! Yearly plans offer lower monthly-equivalent pricing.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-
-    <footer class="footer">
-
-        <div class="logo">PRICELY<span>.</span></div>
-
-        <p>Simple pricing. Smarter decisions.</p>
-
-        <p class="copyright">
-            © 2026 PRICELY. All rights reserved.
+        <h1>
+            Take control of<br>
+            your subscriptions.<br>
+            <span>Grow without limits.</span>
+        </h1>
+
+        <p>
+            Manage your plans, track your spending and
+            discover the right subscription for your business.
+            Everything you need, all in one place.
         </p>
 
-    </footer>
+        <div class="hero-buttons">
+
+            <a href="pricing.html" class="primary-btn">
+                Explore Plans
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#features" class="secondary-btn">
+                Discover Features
+            </a>
+
+        </div>
+
+        <div class="hero-trust">
+
+            <div class="trust-avatars">
+                <span>A</span>
+                <span>J</span>
+                <span>M</span>
+                <span>+</span>
+            </div>
+
+            <div>
+                <strong>Built for growing teams</strong>
+                <p>Simple plans. Clear decisions.</p>
+            </div>
+
+        </div>
+
+    </div>
 
 
-    <script src="script.js"></script>
+    <!-- HERO DASHBOARD PREVIEW -->
+
+    <div class="hero-visual">
+
+        <div class="dashboard-preview">
+
+            <div class="preview-header">
+
+                <div>
+                    <span class="preview-label">OVERVIEW</span>
+                    <h3>Welcome back!</h3>
+                </div>
+
+                <div class="preview-avatar">LK</div>
+
+            </div>
+
+
+            <div class="preview-balance">
+
+                <span>Current Subscription</span>
+
+                <div class="balance-row">
+                    <h2>Professional</h2>
+                    <span class="active-tag">Active</span>
+                </div>
+
+                <p>Your subscription is running smoothly.</p>
+
+            </div>
+
+
+            <div class="preview-stats">
+
+                <div class="preview-stat">
+                    <span>Monthly Cost</span>
+                    <h3>₹699</h3>
+                    <small>Current plan</small>
+                </div>
+
+                <div class="preview-stat">
+                    <span>Projects</span>
+                    <h3>12/15</h3>
+                    <small>Used projects</small>
+                </div>
+
+            </div>
+
+
+            <div class="preview-footer">
+
+                <div>
+                    <span>Next billing date</span>
+                    <strong>January 06, 2027</strong>
+                </div>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </div>
+
+        </div>
+
+
+        <div class="floating-card">
+
+            <div class="floating-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <div>
+                <span>Subscription Status</span>
+                <h4>All systems active</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TRUST SECTION -->
+
+<section class="trusted-section">
+
+    <p>DESIGNED FOR MODERN TEAMS AND BUSINESSES</p>
+
+    <div class="trusted-brands">
+
+        <span><i class="fa-solid fa-layer-group"></i> LAYERS</span>
+
+        <span><i class="fa-solid fa-cube"></i> SQUARE</span>
+
+        <span><i class="fa-solid fa-bolt"></i> VOLT</span>
+
+        <span><i class="fa-solid fa-shapes"></i> SHAPELY</span>
+
+        <span><i class="fa-solid fa-circle-nodes"></i> NEXORA</span>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section class="stats-section">
+
+    <div class="stat-item">
+        <h2>3<span>+</span></h2>
+        <p>Flexible Pricing Plans</p>
+    </div>
+
+    <div class="stat-item">
+        <h2>24<span>/7</span></h2>
+        <p>Platform Availability</p>
+    </div>
+
+    <div class="stat-item">
+        <h2>100<span>%</span></h2>
+        <p>Transparent Pricing</p>
+    </div>
+
+    <div class="stat-item">
+        <h2>1<span>+</span></h2>
+        <p>Unified Platform</p>
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+
+<section class="features-section" id="features">
+
+    <div class="section-top">
+
+        <div>
+            <span class="section-tag">POWERFUL FEATURES</span>
+
+            <h2>Everything you need.<br>
+                Nothing you don't.
+            </h2>
+        </div>
+
+        <a href="features.html" class="text-link">
+            Explore all features →
+        </a>
+
+    </div>
+
+
+    <div class="features-grid">
+
+        <div class="feature-card">
+
+            <div class="feature-icon blue-icon">
+                <i class="fa-solid fa-chart-pie"></i>
+            </div>
+
+            <h3>Smart Dashboard</h3>
+
+            <p>
+                Get a complete overview of your subscription,
+                account activity and usage.
+            </p>
+
+            <a href="features.html">Learn more →</a>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon green-icon">
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+
+            <h3>Billing Management</h3>
+
+            <p>
+                Keep track of billing cycles, subscription
+                costs and payment history.
+            </p>
+
+            <a href="features.html">Learn more →</a>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon orange-icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+
+            <h3>Flexible Plans</h3>
+
+            <p>
+                Explore different subscription options
+                and upgrade when your needs change.
+            </p>
+
+            <a href="features.html">Learn more →</a>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon purple-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <h3>Usage Analytics</h3>
+
+            <p>
+                Understand your resource usage
+                with clear and simple insights.
+            </p>
+
+            <a href="features.html">Learn more →</a>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon red-icon">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+
+            <h3>Smart Notifications</h3>
+
+            <p>
+                Stay informed about important account
+                updates and upcoming billing dates.
+            </p>
+
+            <a href="features.html">Learn more →</a>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon navy-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <h3>Account Security</h3>
+
+            <p>
+                Manage your account with organized
+                settings and secure access.
+            </p>
+
+            <a href="features.html">Learn more →</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+
+<section class="how-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">HOW IT WORKS</span>
+
+        <h2>Get started in three simple steps.</h2>
+
+        <p>A straightforward experience from the very beginning.</p>
+
+    </div>
+
+
+    <div class="steps-container">
+
+        <div class="step-card">
+
+            <span class="step-number">01</span>
+
+            <div class="step-icon">
+                <i class="fa-solid fa-user-plus"></i>
+            </div>
+
+            <h3>Create Your Account</h3>
+
+            <p>Sign up and set up your personal account in minutes.</p>
+
+        </div>
+
+
+        <div class="step-card">
+
+            <span class="step-number">02</span>
+
+            <div class="step-icon">
+                <i class="fa-solid fa-list-check"></i>
+            </div>
+
+            <h3>Choose Your Plan</h3>
+
+            <p>Explore the available plans and select what works for you.</p>
+
+        </div>
+
+
+        <div class="step-card">
+
+            <span class="step-number">03</span>
+
+            <div class="step-icon">
+                <i class="fa-solid fa-rocket"></i>
+            </div>
+
+            <h3>Manage Everything</h3>
+
+            <p>Track your subscription and manage your account easily.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA SECTION -->
+
+<section class="cta-section">
+
+    <div class="cta-content">
+
+        <span>READY TO GET STARTED?</span>
+
+        <h2>
+            Make smarter subscription<br>
+            decisions today.
+        </h2>
+
+        <p>
+            Find the right plan and take the next step
+            towards better subscription management.
+        </p>
+
+        <a href="pricing.html" class="cta-button">
+            View Pricing Plans →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                PRICELY<span>.</span>
+            </a>
+
+            <p>
+                Simplifying subscription management
+                through clarity, flexibility and control.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>PLATFORM</h4>
+
+            <a href="pricing.html">Pricing</a>
+            <a href="features.html">Features</a>
+            <a href="#">Dashboard</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>COMPANY</h4>
+
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="#faq">FAQ</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>ACCOUNT</h4>
+
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="#">Settings</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>© 2026 PRICELY. All rights reserved.</p>
+
+        <p>Designed with clarity. Built for growth.</p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
 
 </body>
 

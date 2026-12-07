@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | PRICELY</title>
+
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">PRICELY<span>.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="features.html">Features</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Log in</a>
+        <a href="register.html" class="signup-btn">Get Started</a>
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+<section class="contact-hero">
+
+    <span class="eyebrow">WE'RE HERE TO HELP</span>
+
+    <h1>Let's start a <span>conversation.</span></h1>
+
+    <p>
+        Have a question, suggestion or feedback?
+        We'd love to hear from you.
+    </p>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+    <!-- LEFT INFORMATION -->
+    <div class="contact-info">
+
+        <span class="eyebrow">GET IN TOUCH</span>
+
+        <h2>We'd love to hear from you.</h2>
+
+        <p class="info-description">
+            Whether you need help understanding the platform
+            or want to share an idea, send us a message.
+        </p>
+
+
+        <div class="contact-info-card">
+
+            <div class="info-icon">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div>
+                <h3>Email Support</h3>
+                <p>support@pricely.example</p>
+                <span>For general questions and support.</span>
+            </div>
+
+        </div>
+
+
+        <div class="contact-info-card">
+
+            <div class="info-icon">
+                <i class="fa-solid fa-comments"></i>
+            </div>
+
+            <div>
+                <h3>General Enquiries</h3>
+                <p>We're ready to listen.</p>
+                <span>Share your suggestions and feedback.</span>
+            </div>
+
+        </div>
+
+
+        <div class="contact-info-card">
+
+            <div class="info-icon">
+                <i class="fa-solid fa-circle-question"></i>
+            </div>
+
+            <div>
+                <h3>Help Center</h3>
+                <p>Explore common questions.</p>
+                <span>Find quick answers in our FAQ section.</span>
+            </div>
+
+        </div>
+
+
+        <div class="contact-note">
+            <i class="fa-solid fa-shield-halved"></i>
+            <p>
+                Please avoid including passwords or sensitive
+                payment information in your message.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- CONTACT FORM -->
+    <div class="contact-form-wrapper">
+
+        <div class="form-heading">
+            <h2>Send us a message</h2>
+            <p>Fill in the details below.</p>
+        </div>
+
+
+        <form id="contactForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="firstName">First Name</label>
+                    <input
+                        type="text"
+                        id="firstName"
+                        placeholder="Enter first name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name</label>
+                    <input
+                        type="text"
+                        id="lastName"
+                        placeholder="Enter last name"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="you@example.com"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="subject">What can we help with?</label>
+
+                <select id="subject" required>
+
+                    <option value="">Select a subject</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                    <option value="Account Support">Account Support</option>
+                    <option value="Subscription">Subscription Question</option>
+                    <option value="Billing">Billing Question</option>
+                    <option value="Feedback">Feedback</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">Your Message</label>
+
+                <textarea
+                    id="message"
+                    rows="6"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <div class="form-checkbox">
+
+                <input type="checkbox" id="consent" required>
+
+                <label for="consent">
+                    I agree to submit this information for this demo enquiry.
+                </label>
+
+            </div>
+
+
+            <button type="submit" class="submit-btn">
+                Send Message
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <p class="form-status" id="formStatus"></p>
+
+            <p class="form-disclaimer">
+                Demo form only. Messages are not sent to a real support team.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ SHORTCUT -->
+<section class="contact-bottom">
+
+    <div>
+        <span class="eyebrow">NEED QUICK ANSWERS?</span>
+        <h2>Explore our Help Center.</h2>
+        <p>
+            You may find the answer you're looking for
+            in our frequently asked questions.
+        </p>
+    </div>
+
+    <a href="faq.html">
+        Visit FAQ <i class="fa-solid fa-arrow-right"></i>
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">PRICELY<span>.</span></a>
+
+            <p>
+                Smarter subscription management
+                starts with better visibility.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h4>Explore</h4>
+
+            <a href="index.html">Home</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="features.html">Features</a>
+            <a href="about.html">About</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h4>Support</h4>
+
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <p>© 2026 PRICELY. Demo project. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+<script src="js/contact.js"></script>
+
+</body>
+</html>
